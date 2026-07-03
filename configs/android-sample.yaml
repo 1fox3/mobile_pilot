@@ -1,0 +1,16 @@
+# mobile_pilot 示例配置 (Android)
+# 通过 `mp session start -c configs/android-sample.yaml` 加载
+
+appium_server_url: http://127.0.0.1:4723
+platform_name: Android
+automation_name: UiAutomator2
+device_name: Pixel_7_API_34
+platform_version: "14"
+udid: emulator-5554
+no_reset: true
+new_command_timeout: 180
+
+# 任意的额外能力 (appium:* 命名空间会自动展开)
+extras:
+  appium:settings:
+    waitForIdleTimeout: 100

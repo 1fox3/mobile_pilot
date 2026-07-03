@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv
+
+# uv
+uv.lock.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Appium artifacts
+.screenshots/
+.logs/
+appium-debug.log
+*.cap
+*.app
+*.apk
+*.ipa

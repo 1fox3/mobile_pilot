@@ -1,0 +1,10 @@
+# mobile_pilot 示例配置 (iOS)
+# 通过 `mp session start -c configs/ios-sample.yaml` 加载
+
+appium_server_url: http://127.0.0.1:4723
+platform_name: iOS
+automation_name: XCUITest
+device_name: iPhone 15
+platform_version: "17.0"
+udid: 00008110-001234567890ABCD
+no_reset: true
